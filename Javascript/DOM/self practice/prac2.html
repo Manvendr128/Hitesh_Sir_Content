@@ -17,7 +17,16 @@
 <p class="info">JavaScript is easy</p>
 <p class="info">DOM is interesting</p>
 
+<div id="box">
+    Hello Students
+    <p style="display:none">Hidden Text</p>
+</div>
+
 <button>Click Me</button>
+
+<img id="myImage" src="old.jpg" alt="Old Image">
+
+<a id="myLink" href="https://google.com">Google</a>
   
 </body>
 <script>
@@ -50,6 +59,46 @@
     h1.classList.add("highlight");
     // h1.classList.remove("highlight");
     console.log(h1.classList.contains("highlight"));
+
+    // TASK - 4
+
+    let i = document.getElementById("myImage");
+    console.log(i.getAttribute("src"));
+    i.setAttribute("alt","New Image");
+    i.setAttribute("src","new.jpg");
+
+    let l = document.getElementById("myLink");
+    console.log(l.getAttribute("href"));
+    l.setAttribute("target","_blank");
+
+    console.log(i.hasAttribute("alt"));
+
+    //TASK - 5
+
+    let head = document.createElement("h2")
+    console.log(head.textContent = "My Student Profile")
+    head.style.color = "blue";
+
+    let para = document.createElement("p")
+
+    console.log(para.textContent = "Name : Manvendra Singh");
+
+    para.style.backgroundColor = "yellow";
+    
+    let bt = document.createElement("button");
+
+    console.log(bt.textContent = "View Profile");
+    bt.setAttribute("class","myButton");
+
+    console.log(head);
+    console.log(para);
+    console.log(bt);
+
+    //TASK - 6
+
+    
+
+
     
 
     
