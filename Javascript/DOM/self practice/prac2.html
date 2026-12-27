@@ -27,6 +27,11 @@
 <img id="myImage" src="old.jpg" alt="Old Image">
 
 <a id="myLink" href="https://google.com">Google</a>
+
+
+<div id="container">
+    <h1>My Website</h1>
+</div>
   
 </body>
 <script>
@@ -96,7 +101,20 @@
 
     //TASK - 6
 
-    
+    let pr = document.createElement("p");
+    pr.textContent = "I am Learning DOM"
+
+    let btt = document.createElement("button");
+    btt.textContent = "Click Me";
+
+    let d = document.getElementById("container")
+    d.appendChild(pr);
+    d.appendChild(btt);
+
+    let h2 = document.createElement("h2");
+    h2.textContent = "JavaScript Practice";
+
+    d.append(h2);
 
 
     
