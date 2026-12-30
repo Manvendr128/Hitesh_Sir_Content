@@ -32,6 +32,12 @@
 <div id="container">
     <h1>My Website</h1>
 </div>
+
+<div id="parent">
+    <h1 id="heading">My Website</h1>
+    <p id="para">Learning JavaScript</p>
+    <button id="btn">Click Me</button>
+</div>
   
 </body>
 <script>
@@ -115,6 +121,24 @@
     h2.textContent = "JavaScript Practice";
 
     d.append(h2);
+
+    //TASK - 7
+
+    let pa = document.getElementById("para");
+    console.log(pa.parentElement);
+
+    let div = document.getElementById("parent");
+    console.log(div.children);
+
+    console.log(div.firstElementChild);
+    console.log(div.lastElementChild);
+
+    let h1 = document.getElementById("heading");
+    console.log(h1.nextElementSibling);
+
+    let b = document.getElementById("btn");
+    console.log(b.previousElementSibling);
+
 
 
     

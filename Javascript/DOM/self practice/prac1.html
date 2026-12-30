@@ -63,6 +63,12 @@ heading.style.backgroundColor = "lightyellow";
 
 console.log(heading);
 
+<div>
+    <h1 id="heading">Hello</h1>
+    <p id="para">Welcome</p>
+    <button id="btn">Click Me</button>
+</div>
+
 
 
 
@@ -97,5 +103,27 @@ console.log(heading);
 // let p = document.getElementById("para");
 
 // div.removeChild(p);
+
+// DOM TRAVERSAL
+
+let p = document.getElementById("para");
+
+console.log(p.parentElement);
+
+let div = document.getElementById("parent");
+
+console.log(div.children);
+
+console.log(div.children[0]); // h1
+console.log(div.children[1]); // p
+
+let h1 = document.getElementById("heading");
+
+console.log(h1.nextElementSibling);
+
+let btn = document.getElementById("btn");
+
+console.log(btn.previousElementSibling);
+
 </script>
 </html>
